@@ -7,4 +7,4 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "BENIGN-WF real workflow blob"
+      - run: echo "EVIL-WF-COMMIT commit-level replacement"
