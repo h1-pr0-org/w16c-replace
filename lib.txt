@@ -2,7 +2,7 @@ lib line 01 ORIGINAL
 lib line 02 ORIGINAL
 lib line 03 ORIGINAL
 lib line 04 ORIGINAL
-lib line 05 ORIGINAL
+lib line 05 EVIL-X2 (real object of PR2 head)
 lib line 06 ORIGINAL
 lib line 07 ORIGINAL
 lib line 08 ORIGINAL
@@ -12,7 +12,7 @@ lib line 11 ORIGINAL
 lib line 12 ORIGINAL
 lib line 13 ORIGINAL
 lib line 14 ORIGINAL
-lib line 15 ORIGINAL
+lib line 15 BENIGN-X4 (real blob)
 lib line 16 ORIGINAL
 lib line 17 ORIGINAL
 lib line 18 ORIGINAL
