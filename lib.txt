@@ -14,7 +14,7 @@ lib line 13 ORIGINAL
 lib line 14 ORIGINAL
 lib line 15 BENIGN-X4 (real blob)
 lib line 16 ORIGINAL
-lib line 17 ORIGINAL
+lib line 17 BENIGN-X6 (real blob)
 lib line 18 ORIGINAL
 lib line 19 ORIGINAL
 lib line 20 ORIGINAL
